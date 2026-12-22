@@ -1,0 +1,7 @@
+*.o
+mini_prover
+test-group
+test-simple
+test-group_san
+test-simple_san
+*.dSYM/
