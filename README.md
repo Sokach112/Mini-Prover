@@ -1,4 +1,4 @@
-# mini_prover
+# Mini Prover
 
 A small first-order theorem prover organised the way Davis, Logemann &
 Loveland (1962), *A Machine Program for Theorem-Proving*, describe the
